@@ -1,0 +1,7 @@
+tunnel: 887473ff-6b70-468b-80c6-4eff117bc71c
+credentials-file: /home/prakarn/.cloudflared/887473ff-6b70-468b-80c6-4eff117bc71c.json
+
+ingress:
+  - hostname: www.popcornthai.com # The domain you want to use
+    service: http://localhost:3000
+  - service: http_status:404
